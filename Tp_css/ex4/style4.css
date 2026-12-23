@@ -1,6 +1,17 @@
-/* Feuille de style additionnelle : Tp_css/ex4/style4.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+html { 
+    font-size: 10px; 
 }
-*/
+div { 
+    font-size: 30px;
+}
+div p {
+    font-size: 1.2em; 
+}
+div p span {
+    font-size: 1.5em; 
+    color: #e74c3c;
+}
+div p.racine {
+    font-size: 2rem; 
+    color: #0b6fbf;
+}
